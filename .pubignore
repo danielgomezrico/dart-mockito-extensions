@@ -1,0 +1,14 @@
+# Development and CI
+.github/
+.idea/
+.agents/
+.metadata
+build/
+coverage/
+
+# Tests (consumers don't need them; examples suffice)
+test/
+
+# IDE and OS artifacts
+*.iml
+.DS_Store
