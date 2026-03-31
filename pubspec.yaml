@@ -1,0 +1,25 @@
+name: dart_test_extensions
+description: "Dart test extensions for cleaner, more expressive tests — ChangeNotifier state capture, mockito sugar, stream helpers, and widget test utilities."
+version: 0.1.0
+repository: https://github.com/danielgomezrico/dart-test-extensions
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+  flutter: ">=3.13.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  mockito: ^5.4.3
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.4
+
+topics:
+  - testing
+  - extensions
+  - flutter
+  - mockito
